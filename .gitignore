@@ -1,0 +1,24 @@
+# Environnements virtuels Python
+.venv/
+venv/
+ov_whisper_env/
+
+# Modèles OpenVINO téléchargés localement
+ov_models/
+
+# Sorties générées par le script
+*_log.txt
+*.txt
+
+# Dossiers temporaires
+_ov_temp/
+
+# Caches Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Artefacts divers
+.DS_Store
+Thumbs.db
